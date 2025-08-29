@@ -1,0 +1,4 @@
+sensor_msgs/PointCloud2 add_points_send
+sensor_msgs/PointCloud2 removed_points_send
+---
+bool success

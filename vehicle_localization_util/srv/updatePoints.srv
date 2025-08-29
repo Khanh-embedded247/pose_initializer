@@ -1,0 +1,5 @@
+uint64 points_added
+uint64 points_removed
+TypeDataUpdatePoint cloud_data
+---
+bool success

@@ -1,0 +1,2 @@
+sensor_msgs/PointCloud2 added_points
+sensor_msgs/PointCloud2 removed_points

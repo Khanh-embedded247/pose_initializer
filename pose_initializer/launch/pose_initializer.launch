@@ -1,0 +1,12 @@
+<launch>
+  <node pkg="pose_initializer" type="pose_initializer" name="pose_initializer" output="screen">
+
+    <param name="particles_num" value="200" />
+    <param name="n_startup_trials" value="50" />
+    <param name="map_frame" value="enu" />
+    <param name="filter_point_lidar" value="3.0" />
+
+    <!-- <remap from="velodyne_points" to="/sensing/lidar/top/rectified/pointcloud_bag" /> -->
+    <remap from="velodyne_points" to="/sensing/lidar/top_c32/lslidar_point_cloud" />
+  </node>
+</launch>
